@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>footers</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .footer{
+            background: #2d2638;
+            color: #fff;
+        }
+        /* newsletter */
+        .footer-newsletter{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px 60px;
+            background: #3a3248;
+        }
+        .newsletter-text p{
+            margin: 0;
+            font-size: 12px;
+            opacity: 0.7;
+
+        }
+        .newsletter-text h2{
+            margin: 5px 0 0;
+        }
+        .newsletter-form{
+            display: flex;
+            align-items: center;
+        }
+        .newsletter-form input{
+            padding: 12px 20px;
+            border-radius: 30px 0 0 30px;
+            border: none;
+            outline: none;
+            width: 250px;
+        }
+        .newsletter-form button{
+            padding: 12px 25px;
+            border: none;
+            border-radius: 0 30px 30px 0;
+            background: #2d2638;
+            color: white;
+            cursor: pointer;
+            transform: 0.3s;
+        }
+        .newsletter-form button:hover{
+            background: #000;
+        }
+        
+        /* footer content */
+        .footer-content{
+            display: flex;
+            justify-content: space-between;
+            padding: 50px 60px;
+            flex-wrap: wrap;
+        }
+        .footer-col{
+            flex: 1;
+            min-width: 180px;
+            margin-bottom: 20px;
+        }
+        .footer-col h4{
+            margin-bottom: 15px;
+
+        }
+        .footer-col ul{
+            list-style: none;
+            padding: 0;
+        }
+        .footer-col ul li{
+            margin: 10px;
+        }
+        .footer-col ul li a{
+            color: #ccc;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .footer-col ul li a:hover{
+            color: white;
+        }
+        .brand p{
+            font-size: 13px;
+            color: #aaa;
+        }
+
+
+
+
+
+
+    </style>
+</head>
+
+<body>
+    <footer class="footer">
+        <!-- newsletter section  -->
+        <div class="footer-newsletter">
+            <div class="newsletter-text">
+                <p>SUBSCRIBE TO OUR</p>
+                <h2>NEWSLETTER</h2>
+            </div>
+            <form action="" class="newsletter-form">
+                <input type="email" placeholder="Enter email address" required>
+                <button type="submit">SUBMIT</button>
+            </form>
+        </div>
+        <!--footer links  -->
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>information</h4>
+                <ul>
+                    <li><a href="#">Our Company</a></li>
+                    <li><a href="#">Data</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Application</h4>
+                <ul>
+                    <li><a href="#">Download</a></li>
+                    <li><a href="#">Bike provider</a></li>
+                    <li><a href="#">How to used</a></li>
+                </ul>
+
+            </div>
+            <div class="footer-col">
+                <h4>API</h4>
+                <ul>
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">Credential</a></li>
+                    <li><a href="#">Developer info</a></li>
+                </ul>
+            </div>
+            <div class="footer-col brand">
+                <h4>Colorib</h4>
+                <p>Copyright &copy; 2021 All rights reserved| This template is made with love by Colorib.com </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+    
+</body>
+</html>

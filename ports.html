@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>footer of a website</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .footer{
+            background: rgb(54, 34, 34);
+            color: white;
+        }
+        /* newsletter section */
+        .newsletter{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 40px 60px;
+            background: rgb(56, 35, 35);   
+        }
+        .newsletter-text P{
+            margin: 0;
+            font-size: 12px;
+            opacity: 0.8;
+        }
+        .newsletter-text h4{
+            margin: 5px 0 0;
+        }
+        .newsletter-form{
+            display: flex;
+            align-items: center;
+        }
+       
+        .newsletter-form input{
+            padding: 12px 30px;
+            border-radius: 30px 0 0 30px;
+            border: none;
+            outline: none;
+            width: 300px;
+        }
+        .newsletter-form button{
+            padding: 10px 22px;
+            border: 1px solid white;
+            border-radius: 0 30px 30px 0;
+            background: #2d2638;
+            color: white;
+            cursor: pointer;
+            transform: 0.3s;
+        }
+        .newsletter-form button:hover{
+            background: #000;
+        }
+
+
+         /* footer head */
+
+         .footer-head{
+            display: flex;
+            justify-content: space-between;
+            padding: 50px 60px;
+            
+               
+        }
+        .footer-2{
+            flex: 1;
+            min-width: 200px;
+            margin-bottom: 20px;
+        }
+        .footer-2 h4{
+            margin-bottom: 15px;
+        }
+        .footer-2 ul{
+            list-style: none;
+            padding: 0
+        }
+        .footer-2 ul li{
+            margin: 10px;
+        }
+        .footer-2 ul li a{
+            color: #ccc;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .footer-2 ul li a{
+            color: white;
+        }
+        .brand p{
+            font-size: 13px;
+            color: #aaa
+        }
+        span{
+            color: whitesmoke;
+        }
+        
+
+
+
+            
+
+
+
+    </style>
+</head>
+<body>
+    <footer class="footer">
+        <!-- nesletter section -->
+        <div class="newsletter">
+            <div class="newsletter-text">
+                <p>SUBSCRIBE TO OUR</p>
+                <h4>NEWSLETTER</h4>
+            </div>
+                <form action="" class="newsletter-form">
+                    <input type="email" placeholder="Enter email address" required>
+                    <button type="button">SUBMIT</button>
+                </form>
+            
+        </div>
+            <!--footer links  -->
+            <div class="footer-head">
+                <div class="footer-2">
+                    <h4>Information</h4>
+                    <ul>
+                    <li><a href="#">&ccirc;Our Company</a></li>
+                    <li><a href="#">&ccirc;Data</a></li>
+                    <li><a href="#">&ccirc;Pricing</a></li>
+                    <li><a href="#">&ccirc;Contact Us</a></li>
+                    <li><a href="#">&ccirc;Support</a></li>
+                    </ul>
+
+                </div>
+                <div class="footer-2">
+                    <h4>Application</h4>
+                    <ul>
+                    <li><a href="#">&ccirc;Download</a></li>
+                    <li><a href="#">&ccirc;Bike Provider</a></li>
+                    <li><a href="#">&ccirc;How to Use</a></li>
+                    </ul>
+                </div>
+                <div class="footer-2">
+                    <h4>API</h4>
+                    <ul>
+                    <li><a href="#">&ccirc;Documentation</a></li>
+                    <li><a href="#">&ccirc;Credential</a></li>
+                    <li><a href="#">&ccirc;Developer Info</a></li> 
+                    </ul>  
+                </div>
+                <div class="footer-col brand">
+                 <h4>Colorib</h4>
+                <p>Copyright &copy; 2021 All rights reserved|This template is made with love by <span>Colorib.com</span> </p>
+    
+                </div>
+            </div>          
+    </footer>
+</body>
+</html>

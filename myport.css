@@ -1,0 +1,321 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.hero{
+    height: 100vh;
+    width: 100%;
+    background-color: #191919;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    padding-left: 5%;
+    padding-right: 5%;
+    background: rgb(35, 71, 138);
+    
+}
+.logo{
+   color: whitesmoke;
+   font-size: 25px;
+   letter-spacing: 1px;
+   cursor: pointer;
+   margin-bottom: 10px;
+   margin-right: 10px;
+   
+}
+span{
+    color: tomato;
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    padding: 10px 25px;
+    border-radius: 15px;
+    margin-bottom: 10px;  
+}
+nav ul li a{
+    color: whitesmoke;
+    text-decoration: none;
+    
+    font-weight: bold;
+    transition: 0.5s ease;
+    margin-bottom: 10px;
+    
+}
+nav ul li a:hover{
+    color: tomato;
+    background: rgb(61, 32, 32)
+}
+.active{
+    background: rgb(61, 32, 32);
+}
+.btn{
+    background-color: tomato;
+    color: whitesmoke;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 30px;
+    margin-bottom: 5px;
+    padding-left: 10px;
+    transition: transform .4s;
+}
+.btn:hover{
+    transform: scale(1.2);
+}
+.content{
+    position: absolute;
+    top: 45%;
+    left: 5%;   
+}
+h1{
+    color: antiquewhite;
+    margin-bottom: 10px;
+}
+h3{
+    color: #fcfc;
+    margin-bottom: 10px;
+}
+.newslatter form{
+    width: 350px;
+    max-width: 100%;
+    position: relative;
+}
+.newslatter form input:first-child{
+    display: inline-block;
+    width: 100%;
+    padding: 14px 100px 14px 15px ;
+    border: 2px solid tomato;
+    outline: none;
+    border-radius: 30px;
+}
+.newslatter form input:last-child{
+    position: absolute;
+    display: inline-block;
+    outline: none;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 30px;
+    background-color: tomato;
+    color: antiquewhite;
+    box-shadow: 0px 0px 5px #000, 0px 0px 15px #858585;
+    top: 6px;
+    right: 6px;
+}
+.image{
+    height: 80%;
+    width: 30%;
+    position: absolute;
+    right: 100px;
+    transform: translate(-60%);
+    bottom: 0;
+}
+.image img{
+    left: 40px;
+}
+.about{
+    width: 100%;
+    padding: 100px 0;
+    background-color: #191919;
+}
+.about img{
+    height: auto;
+    width: 420px;
+}
+.about-text{
+    width: 550px;
+}
+.main{
+    width: 1000px;
+    max-width:90%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.about-text h1{
+    color: antiquewhite;
+    font-size: 75px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+.about-text h5{
+    color: antiquewhite;
+    letter-spacing: 2px;
+    font-size: 22px;
+    margin-bottom: 25px;
+    margin-left: 20px;
+}
+.about-text p{
+    color: #fcfc;
+    letter-spacing: 1px;
+    line-height: 20px;
+    font-size: 18px;
+    margin-bottom: 45px;
+    margin-left: 20px;
+}
+button{
+    background-color: tomato;
+    color: antiquewhite;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 13px 30px;
+    border-radius: 30px;
+    transition: .4s;
+    margin-left: 20px;
+}
+button:hover{
+    background-color: transparent;
+    border: 2px solid ;
+    color: tomato;
+}
+.service{
+    background: #101010;
+    width: 100%;
+    padding: 100px 0px;
+    
+    
+}
+.title h1{
+    color: whitesmoke;
+    font-size: 50px;
+    width: 1130px;
+    margin-bottom: 40px;
+    text-align: center;
+
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+}
+.card{
+    height: 365px;
+    width: 325px;
+    padding: 20px 20px;
+    background: #191919;
+    border-radius: 20px;
+    margin: 10px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+.card i{
+    font-size: 40px;
+    display: block;
+    text-align: center;
+    margin: 25px 100px;
+    color: red;
+
+}
+h5{
+    color: whitesmoke;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.pra p{
+    color: #fcfc;
+    font-size: 16px;
+    line-height: 25px;
+    margin-bottom: 25px;
+}
+.card .button{
+    background: red;
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 9px 20px;
+    border-radius: 30px;
+    transition: .4s;
+    
+}
+.card .button:hover{
+    background: transparent;
+    border: 2px solid red;
+    cursor: pointer;
+}
+.contact-me{
+    margin-top: 50px;
+    width: 100%;
+    height: 290px;
+    background: #191919;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+   .contact-me p{
+    color: antiquewhite;
+    font-size: 30px;
+    font-weight: bold;
+    
+   } 
+   .contact-me .button-two{
+    background: red;
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 9px 20px;
+    border-radius: 30px;
+    margin-top: 20px;
+    transition: .4s;
+   }
+   .contact-me .button-two:hover{
+    background: transparent;
+    border: 2px solid red;
+    cursor: pointer;
+
+   }
+   footer{
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background: #101010;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   }
+   footer p:nth-child(2){
+    color: antiquewhite;
+    font-size: 17px;
+    width: 500px;
+    text-align: center;
+    line-height: 26px;
+   }
+   .social{
+    display: flex;
+   }
+   .social a{
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: red;
+    border-radius: 50%;
+    margin: 22px 10px;
+    color: antiquewhite;
+    text-decoration: none;
+    font-size: 20px;
+   }
+   .end{
+    position: absolute;
+    color: red;
+    bottom: 35px;
+    font-size: 14px;
+   }
+
+
+
